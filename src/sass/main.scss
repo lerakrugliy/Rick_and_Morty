@@ -1,0 +1,19 @@
+@use "./utils/variables";
+
+@use "./base/common";
+@use "./base/container";
+@use "./base/reset";
+
+@use "./layout/header_main";
+@use "./layout/hero_main";
+@use "./layout/gallery_characters_main";
+@use "./layout/slider_characters_main";
+@use "./layout/footer_light";
+
+@use "./layout/header";
+@use "./layout/hero_characters";
+@use "./layout/list_characters";
+@use "./layout/footer_dark";
+
+@use "./layout/hero_episodes";
+@use "./layout/list_episodes";
