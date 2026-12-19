@@ -1,28 +1,35 @@
-<section class="list-episodes">
-  <div class="list-episodes__ticker">
-    <ul class="list-episodes__ticker-list">
-      <li>Rick and Morty</li>
-      <li>Portal travel</li>
-      <li>Dimension hopping</li>
-      <li>Rick and Morty</li>
-      <li>Intergalactic adventures</li>
+<section class="episodes-list">
+  <div class="ep-words" aria-hidden="true">
+    <ul class="ep-word-list">
+      <li class="ep-word ep-green">Animated</li>
+      <li class="ep-word ep-yellow">Sitcom</li>
+      <li class="ep-word ep-dark">superpower</li>
+      <li class="ep-word ep-yellow">creative</li>
+      <li class="ep-word ep-yellow">comics</li>
+      <li class="ep-word ep-yellow">characters</li>
+      <li class="ep-word ep-dark">the adventures</li>
+      <li class="ep-word ep-green">Justin Roiland</li>
+      <li class="ep-word ep-green">Amazing!</li>
+      <li class="ep-word ep-dark">Rick and Morty</li>
+      <li class="ep-word ep-dark">follows</li>
+      <li class="ep-word ep-green">Whoo!</li>
     </ul>
   </div>
 
-  <div class="list-episodes__inner">
-    <form class="list-episodes__filters">
-      <div class="list-episodes__field">
-        <label class="list-episodes__label" for="episode-search">Name</label>
-        <div class="list-episodes__search-control">
+  <div class="ep-list-inner">
+    <form class="ep-filters">
+      <div class="ep-field">
+        <label class="ep-label" for="episode-search">Name</label>
+        <div class="ep-search">
           <input
-            class="list-episodes__input"
+            class="ep-input"
             id="episode-search"
             name="name"
             type="search"
             placeholder="Enter name"
           />
           <button
-            class="list-episodes__search-button"
+            class="ep-search-button"
             type="submit"
             aria-label="Search episodes"
           >
@@ -47,13 +54,13 @@
         </div>
       </div>
 
-      <div class="list-episodes__field">
-        <label class="list-episodes__label" for="episode-season"
+      <div class="ep-field">
+        <label class="ep-label" for="episode-season"
           >Episode code</label
         >
-        <div class="list-episodes__select-control">
+        <div class="ep-select-box">
           <select
-            class="list-episodes__select"
+            class="ep-select"
             id="episode-season"
             name="season"
           >
@@ -75,130 +82,130 @@
       </div>
     </form>
 
-    <ul class="list-episodes__grid">
-      <li class="list-episodes__card" data-title="Pilot" data-season="1">
+    <ul class="ep-grid">
+      <li class="ep-card" data-title="Pilot" data-season="1">
         <img src="./img/episodes/01-pilot.png" />
       </li>
       <li
-        class="list-episodes__card"
+        class="ep-card"
         data-title="Lawnmower Dog"
         data-season="1"
       >
         <img src="./img/episodes/02-lawnmower-dog.png" />
       </li>
-      <li class="list-episodes__card" data-title="Anatomy Park" data-season="1">
+      <li class="ep-card" data-title="Anatomy Park" data-season="1">
         <img src="./img/episodes/03-anatomy-park.png" />
       </li>
       <li
-        class="list-episodes__card"
+        class="ep-card"
         data-title="M. Night Shaym-Aliens!"
         data-season="1"
       >
         <img src="./img/episodes/04-m-night-shaym-aliens.png" />
       </li>
       <li
-        class="list-episodes__card"
+        class="ep-card"
         data-title="Meeseeks and Destroy"
         data-season="1"
       >
         <img src="./img/episodes/05-meeseeks-and-destroy.png" />
       </li>
       <li
-        class="list-episodes__card"
+        class="ep-card"
         data-title="Rick Potion #9"
         data-season="1"
       >
         <img src="./img/episodes/06-rick-potion-9.png" />
       </li>
       <li
-        class="list-episodes__card"
+        class="ep-card"
         data-title="Raising Gazorpazorp"
         data-season="1"
       >
         <img src="./img/episodes/07-raising-gazorpazorp.png" />
       </li>
       <li
-        class="list-episodes__card"
+        class="ep-card"
         data-title="Rixty Minutes"
         data-season="1"
       >
         <img src="./img/episodes/08-rixty-minutes.png" />
       </li>
       <li
-        class="list-episodes__card"
+        class="ep-card"
         data-title="Something Ricked This Way Comes"
         data-season="1"
       >
         <img src="./img/episodes/09-something-ricked-this-way-comes.png" />
       </li>
       <li
-        class="list-episodes__card"
+        class="ep-card"
         data-title="Close Rick-counters of the Rick Kind"
         data-season="1"
       >
         <img src="./img/episodes/10-close-rick-counters.png" />
       </li>
       <li
-        class="list-episodes__card"
+        class="ep-card"
         data-title="Ricksy Business"
         data-season="1"
       >
         <img src="./img/episodes/11-ricksy-business.png" />
       </li>
       <li
-        class="list-episodes__card"
+        class="ep-card"
         data-title="A Rickle in Time"
         data-season="2"
       >
         <img src="./img/episodes/12-a-rickle-in-time.png" />
       </li>
       <li
-        class="list-episodes__card"
+        class="ep-card"
         data-title="Mortynight Run"
         data-season="2"
       >
         <img src="./img/episodes/13-mortynight-run.png" />
       </li>
       <li
-        class="list-episodes__card"
+        class="ep-card"
         data-title="Auto Erotic Assimilation"
         data-season="2"
       >
         <img src="./img/episodes/14-auto-erotic-assimilation.png" />
       </li>
       <li
-        class="list-episodes__card"
+        class="ep-card"
         data-title="Total Rickall"
         data-season="2"
       >
         <img src="./img/episodes/15-total-rickall.png" />
       </li>
-      <li class="list-episodes__card" data-title="Get Schwifty" data-season="2">
+      <li class="ep-card" data-title="Get Schwifty" data-season="2">
         <img src="./img/episodes/16-get-schwifty.png" />
       </li>
       <li
-        class="list-episodes__card"
+        class="ep-card"
         data-title="The Ricks Must Be Crazy"
         data-season="2"
       >
         <img src="./img/episodes/17-the-ricks-must-be-crazy.png" />
       </li>
       <li
-        class="list-episodes__card"
+        class="ep-card"
         data-title="Big Trouble in Little Sanchez"
         data-season="2"
       >
         <img src="./img/episodes/18-big-trouble-little-sanchez.png" />
       </li>
       <li
-        class="list-episodes__card"
+        class="ep-card"
         data-title="Interdimensional Cable 2: Tempting Fate"
         data-season="2"
       >
         <img src="./img/episodes/19-interdimensional-cable-2.png" />
       </li>
       <li
-        class="list-episodes__card"
+        class="ep-card"
         data-title="Look Who's Purging Now"
         data-season="2"
       >
@@ -206,7 +213,7 @@
       </li>
     </ul>
 
-    <p class="list-episodes__empty" role="status" hidden>
+    <p class="ep-empty" role="status" hidden>
       No episodes match your search.
     </p>
   </div>
