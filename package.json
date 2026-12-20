@@ -13,6 +13,7 @@
   },
   "devDependencies": {
     "glob": "^8.1.0",
+    "parcel": "^2.16.4",
     "vite": "^4.5.2"
   },
   "author": " <@gmail.com>",

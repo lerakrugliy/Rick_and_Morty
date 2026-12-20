@@ -1,1 +1,75 @@
+.hero-episodes {
+  font-family: var(--font-family);
+  background: #0d171d;
+  color: #fafafa;
+  border-radius: 0 0 56px 56px;
+  padding: 100px 24px 120px;
+}
 
+.ep-hero-inner {
+  max-width: 1184px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.ep-copy {
+  max-width: 480px;
+}
+
+.ep-title {
+  font-size: 96px;
+  line-height: 1.1;
+  margin: 0 0 16px;
+}
+
+.ep-description {
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.ep-home {
+  display: inline-block;
+  margin-top: 32px;
+  padding: 12px 24px;
+  border: 1px solid #596266;
+  border-radius: 24px;
+  color: #fafafa;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.ep-home:hover {
+  border-color: #a1d737;
+}
+
+.ep-art {
+  width: 48%;
+  max-width: 560px;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  .hero-episodes {
+    padding: 48px 20px 32px;
+    border-radius: 0 0 32px 32px;
+  }
+
+  .ep-hero-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+
+  .ep-title {
+    font-size: 56px;
+  }
+
+  .ep-art {
+    width: 100%;
+    align-self: center;
+  }
+}
