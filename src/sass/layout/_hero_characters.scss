@@ -1,0 +1,53 @@
+.hero_characters {
+  background-color: var(--bg-dark);
+  padding-top: 62px;
+  padding-bottom: 80px;
+  border-radius: 0 0 60px 60px;
+  &_title {
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 110%;
+    color: var(--first-text-color);
+    margin-bottom: 15px;
+  }
+  &_text {
+    font-weight: 400;
+    color: var(--first-text-color);
+    margin-bottom: 25px;
+  }
+  &_link {
+    border: 1px solid rgba(250, 250, 250, 0.3);
+    border-radius: 1000px;
+    padding: 10px 20px;
+    width: 111px;
+    height: 36px;
+    font-weight: 600;
+    font-size: 12px;
+    color: var(--first-text-color);
+  }
+  &_gradient {
+    &_img {
+      margin-top: 55px;
+      border-radius: 25px;
+      position: relative;
+      z-index: 3;
+    }
+
+    &::after {
+      content: '';
+      position: absolute;
+      border-radius: 200000px;
+      top: 500px;
+      width: 346px;
+      height: 313px;
+
+      filter: blur(94px);
+      background: linear-gradient(
+        180deg,
+        rgba(161, 215, 55, 0.8) 36.46%,
+        rgba(52, 56, 127, 0) 100%
+      );
+    }
+  }
+  
+}
