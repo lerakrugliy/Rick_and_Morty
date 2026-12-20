@@ -5,10 +5,13 @@
     <link rel="icon" type="image/svg+xml" href="/Rick_and_Morty/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Rick and Morty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css" integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     
-    <script type="module" crossorigin src="/Rick_and_Morty/assets/main-bcb45c3d.js"></script>
-    <link rel="stylesheet" href="/Rick_and_Morty/assets/main-30e96b11.css">
+    <script type="module" crossorigin src="/Rick_and_Morty/assets/main-6ab85804.js"></script>
+    <link rel="stylesheet" href="/Rick_and_Morty/assets/main-9e68961e.css">
   </head>
   <body> 
     
@@ -20,60 +23,88 @@
       Smith family and beyond. Get to know these unforgettable characters on a
       whole new level - start exploring now!
     </p>
-    <a href="./index.html">Back home</a>
-    <img src="/Rick_and_Morty/assets/hero_characters-6d2640fe.jpg" alt="Rick" />
-  </div>
+    <a href="./index.html" class="hero_characters_link">Back home</a>
+    <div class="hero_characters_gradient">
+       <img class="hero_characters_gradient_img" src="/Rick_and_Morty/assets/hero_characters-6d2640fe.jpg" alt="Rick" />
+    </div>
+  </div>   
 </section>
 
     <section class="list_characters">
   <div class="container list_characters_container">
     <div class="list_characters_divider">
-      <p class="list_characters_divider_text">superpower</p>
-      <p class="list_characters_divider_text">creative</p>
-      <p class="list_characters_divider_text">Amazing!</p>
-      <p class="list_characters_divider_text">Rick and Morty</p>
-      <p class="list_characters_divider_text">comics</p>
+      <p class="list_characters_divider_text divider_1">superpower</p>
+      <p class="list_characters_divider_text divider_2">creative</p>
+      <p class="list_characters_divider_text divider_3">Amazing!</p>
+      <p class="list_characters_divider_text divider_4">Rick and Morty</p>
+      <p class="list_characters_divider_text divider_5">comics</p>
     </div>
     <form class="list_characters_form">
-      <p class="list_characters_form_text">Name</p>
-      <input type="text" placeholder="Enter name" />
-      <button type="button" class="list_characters_form_button"><img src="#" alt="search" /></button>
+      <div class="list_characters_form_div">
+        <p class="list_characters_form_text">Name</p>
+        <input class="list_characters_form_input list_characters_form_input_name" type="text" placeholder="Enter name" />
+        <button type="button" class="list_characters_form_button">
+          <img src="#" alt="search" />
+        </button>
+      </div>
 
-      <p class="list_characters_form_text">Status</p>
-      <input list="list_characters_form_input-status" class="list_characters_form_input" />
-      <datalist id="list_characters_form_input-status">
-        <option value="Alive"></option>
-        <option value="Dead"></option>
-        <option value="Unknown"></option>
-      </datalist>
+      <div class="list_characters_form_div">
+        <p class="list_characters_form_text">Status</p>
+        <input
+          list="list_characters_form_input-status"
+          class="list_characters_form_input"
+        />
+        <img src="#" alt="arrow" class="list_characters_form_img">
+        <datalist id="list_characters_form_input-status">
+          <option value="Alive"></option>
+          <option value="Dead"></option>
+          <option value="Unknown"></option>
+        </datalist>
+      </div>
 
-      <p class="list_characters_form_text">Species</p>
-      <input list="list_characters_form_input-species" class="list_characters_form_input" />
-      <datalist id="list_characters_form_input-species">
-        <option value="Human"></option>
-        <option value="Alien"></option>
-        <option value="Mythological Creature"></option>
-        <option value="Humanoid"></option>
-        <option value="Animal"></option>
-        <option value="Cronenberg"></option>
-        <option value="Poopybutthole"></option>
-        <option value="Robot"></option>
-        <option value="Disease"></option>
-      </datalist>
+      <div class="list_characters_form_div">
+        <p class="list_characters_form_text">Species</p>
+        <input
+          list="list_characters_form_input-species"
+          class="list_characters_form_input"
+        />
+        <img src="#" alt="arrow" class="list_characters_form_img">
+        <datalist id="list_characters_form_input-species">
+          <option value="Human"></option>
+          <option value="Alien"></option>
+          <option value="Mythological Creature"></option>
+          <option value="Humanoid"></option>
+          <option value="Animal"></option>
+          <option value="Cronenberg"></option>
+          <option value="Poopybutthole"></option>
+          <option value="Robot"></option>
+          <option value="Disease"></option>
+        </datalist>
+      </div>
 
-      <p class="list_characters_form_text">Gender</p>
-      <input list="list_characters_form_input-gender" class="list_characters_form_input" />
-      <datalist id="list_characters_form_input-gender">
-        <option value="All"></option>
-        <option value="Female"></option>
-        <option value="Male"></option>
-        <option value="Genderless"></option>
-        <option value="Unknown"></option>
-      </datalist>
+      <div class="list_characters_form_div">
+        <p class="list_characters_form_text">Gender</p>
+        <input
+          list="list_characters_form_input-gender"
+          class="list_characters_form_input"
+        />
+        <img src="#" alt="arrow" class="list_characters_form_img">
+        <datalist id="list_characters_form_input-gender">
+          <option value="All"></option>
+          <option value="Female"></option>
+          <option value="Male"></option>
+          <option value="Genderless"></option>
+          <option value="Unknown"></option>
+        </datalist>
+      </div>
+
     </form>
+    <div class="list_characters_error">
+<img src="/Rick_and_Morty/assets/list_characters-6b0cdfce.jpg" alt="oops" />
+    <p class="list_characters_error_ text">Oops! Try looking for something else...</p>
+    </div>
+    
   </div>
-  <img src="/Rick_and_Morty/assets/list_characters-6b0cdfce.jpg" alt="oops">
-  <p class="list_characters_text">Oops! Try looking for something else...</p>
 </section>
     
 
