@@ -3,12 +3,32 @@
   padding-top: 62px;
   padding-bottom: 80px;
   border-radius: 0 0 60px 60px;
+  &_container {
+    display: flex;
+    flex-direction: column;
+    @media screen and (min-width: 768px) {
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      gap: 25px;
+    }
+  }
+  &_content {
+    @media screen and (min-width: 768px) {
+      width: 50%;
+    }
+  }
   &_title {
     font-weight: 600;
     font-size: 40px;
     line-height: 110%;
     color: var(--first-text-color);
     margin-bottom: 15px;
+    @media screen and (min-width: 768px) {
+      font-size: 60px;
+      line-height: 100%;
+      text-align: center;
+    }
   }
   &_text {
     font-weight: 400;
@@ -27,10 +47,17 @@
   }
   &_gradient {
     &_img {
-      margin-top: 55px;
       border-radius: 25px;
-      position: relative;
+      width: 335px;
+      height: 335px;
       z-index: 3;
+      margin-top: 40px;
+      position: relative;
+      @media screen and (min-width: 768px) {
+        border-radius: 50px;
+        width: 346px;
+        height: 346px;
+      }
     }
 
     &::after {
@@ -40,14 +67,21 @@
       top: 500px;
       width: 346px;
       height: 313px;
-
+      z-index: 1;
       filter: blur(94px);
       background: linear-gradient(
         180deg,
         rgba(161, 215, 55, 0.8) 36.46%,
         rgba(52, 56, 127, 0) 100%
       );
+      @media screen and (min-width: 768px) {
+        top: 200px;
+        right: 230px;
+        width: 369px;
+        height: 334px;
+      }
     }
   }
-  
+}
+@media screen and (min-width: 768px) {
 }

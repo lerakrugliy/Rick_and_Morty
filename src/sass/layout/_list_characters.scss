@@ -3,15 +3,30 @@
     position: relative;
     margin: 0 auto;
     height: 105px;
-    &_text {
+    @media screen and (min-width: 768px) {
+      height: 170px;
+    }
+    &::after {
+      content: '';
       position: absolute;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 15px 20px;
-      border-radius: 25px;
-      font-size: 16px;
-      font-weight: 600;
+      background-image: url('../../img/divider_mob.png');
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: 100% 100%;
+      top: -30px;
+      left: -80px;
+      width: 504px;
+      height: 115px;
+      @media screen and (min-width: 768px) {
+        background-image: url('../../img/divider_desk.png');
+        left: -350px;
+        top: -80px;
+        width: 1408px;
+        height: 173px;
+      }
+      @media screen and (min-width: 1440px) {
+        left: -130px;
+      }
     }
   }
   &_form {
@@ -19,6 +34,9 @@
     flex-wrap: wrap;
     gap: 10px 8px;
     width: 100%;
+    @media screen and (min-width: 768px) {
+      gap: 16px;
+    }
 
     &_div {
       display: flex;
@@ -26,15 +44,24 @@
       gap: 8px;
       width: calc(50% - 10px);
       position: relative;
+      @media screen and (min-width: 768px) {
+        width: calc(30% - 10px);
+      }
     }
 
     &_div:first-child {
       width: 100%;
+      @media screen and (min-width: 768px) {
+        width: 38%;
+      }
     }
 
     &_text {
       font-weight: 400;
       font-size: 12px;
+      @media screen and (min-width: 768px) {
+        font-size: 14px;
+      }
     }
 
     &_input {
@@ -46,9 +73,14 @@
       box-sizing: border-box;
       background: transparent;
       outline: none;
-
+      @media screen and (min-width: 768px) {
+        height: 50px;
+      }
       &_name {
         background-color: var(--second-divide-color);
+        @media screen and (min-width: 768px) {
+          width: 270px;
+        }
       }
     }
 
@@ -71,66 +103,33 @@
       border: none;
       background: transparent;
       cursor: pointer;
-
+      @media screen and (min-width: 768px) {
+        right: 0px;
+      }
       img {
         width: 32px;
         height: 32px;
       }
     }
   }
-  &_error{
+  &_error {
     display: flex;
     flex-direction: column;
     justify-content: center;
     padding-top: 40px;
     gap: 8px;
     &_text {
-    font-weight: 400;
-    font-size: 16px;
-    text-align: center;
-    line-height: 113%;
-    letter-spacing: 0.02em;
+      font-weight: 400;
+      font-size: 16px;
+      text-align: center;
+      line-height: 113%;
+      letter-spacing: 0.02em;
+      padding-bottom: 80px;
+      @media screen and (min-width: 768px) {
+        font-size: 24px;
+        line-height: 100%;
+        padding-bottom: 128px;
+      }
+    }
   }
-  }
-  
-}
-
-.divider_1 {
-  top: -10px;
-  right: 280px;
-  background-color: var(--bg-dark);
-  color: var(--first-divide-color);
-  transform: rotate(18deg);
-}
-
-.divider_2 {
-  top: -20px;
-  left: 50px;
-  background-color: var(--second-divide-color);
-  color: var(--second-text-color);
-  transform: rotate(131deg);
-}
-
-.divider_3 {
-  top: 10px;
-  right: 75px;
-  background-color: var(--first-divide-color);
-  color: var(--second-text-color);
-  transform: rotate(180deg);
-}
-
-.divider_4 {
-  white-space: nowrap;
-  top: 10px;
-  left: 280px;
-  background-color: var(--third-divide-color);
-  color: var(--first-text-color);
-}
-
-.divider_5 {
-  top: -30px;
-  left: 320px;
-  background-color: var(--second-divide-color);
-  color: var(--second-text-color);
-  transform: rotate(35deg);
 }
