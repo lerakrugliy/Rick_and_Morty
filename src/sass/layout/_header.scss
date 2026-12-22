@@ -1,0 +1,20 @@
+.page-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding-top: 1px;
+    z-index: 10;
+}
+
+.page-header__logo {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.page-header__logo-img {
+    display: block;
+    width: 193px;
+    height: 49px;
+    object-fit: contain;
+}
