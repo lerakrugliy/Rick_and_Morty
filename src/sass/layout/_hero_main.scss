@@ -1,0 +1,51 @@
+/* Хедер накладається зверху на hero-секцію */
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding-top: 32px;
+  z-index: 10;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: 0; /* кнопки стоять впритул, як на макеті */
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 999px;
+  font-family: sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+
+  /* Неактивна кнопка (Episodes) */
+  color: #fafafa;
+  border: 1px solid rgba(250, 250, 250, 0.3);
+  background-color: transparent;
+}
+
+.nav-link:hover {
+  border-color: #a1d737;
+}
+
+/* Активна кнопка (Characters) */
+.nav-link--active {
+  background-color: #a1d737;
+  color: #111111;
+  border-color: #a1d737;
+}
