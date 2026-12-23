@@ -12,11 +12,17 @@
       justify-content: center;
       gap: 25px;
     }
+     @media screen and (min-width: 1440px) {
+      gap: 128px;
+     }
   }
   &_content {
     @media screen and (min-width: 768px) {
       width: 50%;
     }
+     @media screen and (min-width: 1440px) {
+      width: 44%;
+     }
   }
   &_title {
     font-weight: 600;
@@ -29,11 +35,19 @@
       line-height: 100%;
       text-align: center;
     }
+    @media screen and (min-width: 1440px) {
+    font-size: 100px;
+     }
   }
+   
   &_text {
     font-weight: 400;
     color: var(--first-text-color);
     margin-bottom: 25px;
+     @media screen and (min-width: 1440px) {
+      font-size: 16px;
+      line-height: 125%;
+     }
   }
   &_link {
     border: 1px solid rgba(250, 250, 250, 0.3);
@@ -44,6 +58,9 @@
     font-weight: 600;
     font-size: 12px;
     color: var(--first-text-color);
+     @media screen and (min-width: 1440px) {
+      font-size: 14px;
+     }
   }
   &_gradient {
     &_img {
@@ -58,6 +75,10 @@
         width: 346px;
         height: 346px;
       }
+       @media screen and (min-width: 1440px) {
+       width: 504px;
+       height: 504px;
+     }
     }
 
     &::after {
@@ -80,8 +101,9 @@
         width: 369px;
         height: 334px;
       }
+      @media screen and (min-width: 1440px) {
+        right: 430px;
+     }
     }
   }
-}
-@media screen and (min-width: 768px) {
 }

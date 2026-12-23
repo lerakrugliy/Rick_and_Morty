@@ -9,7 +9,7 @@
     &::after {
       content: '';
       position: absolute;
-      background-image: url('../../img/divider_mob.png');
+      background-image: url('../img/divider_mob.png');
       background-repeat: no-repeat;
       background-position: center;
       background-size: 100% 100%;
@@ -18,7 +18,7 @@
       width: 504px;
       height: 115px;
       @media screen and (min-width: 768px) {
-        background-image: url('../../img/divider_desk.png');
+        background-image: url('../img/divider_desk.png');
         left: -350px;
         top: -80px;
         width: 1408px;
@@ -37,6 +37,13 @@
     @media screen and (min-width: 768px) {
       gap: 16px;
     }
+     @media screen and (min-width: 1440px) {
+          gap: 0px 15px;
+          justify-content: center;
+          align-items: center;
+        }
+    
+
 
     &_div {
       display: flex;
@@ -47,14 +54,21 @@
       @media screen and (min-width: 768px) {
         width: calc(30% - 10px);
       }
+       @media screen and (min-width: 1440px) {
+        width: calc(15% - 10px);
+     }
+     
+      &:first-child {
+        margin-right: 100px;
+        @media screen and (min-width: 768px) {
+            margin-right: 60px;
+     }
+        @media screen and (min-width: 1440px) {
+  margin-right: 70px;
+     }
+      
     }
-
-    &_div:first-child {
-      width: 100%;
-      @media screen and (min-width: 768px) {
-        width: 38%;
-      }
-    }
+}
 
     &_text {
       font-weight: 400;
@@ -78,8 +92,12 @@
       }
       &_name {
         background-color: var(--second-divide-color);
+        width: 310px;
         @media screen and (min-width: 768px) {
           width: 270px;
+        }
+         @media screen and (min-width: 1440px) {
+          width: 230px;
         }
       }
     }
@@ -94,7 +112,7 @@
 
     &_button {
       position: absolute;
-      right: 15px;
+      right: -150px;
       top: 5px;
       height: 92px;
       display: flex;
@@ -103,9 +121,9 @@
       border: none;
       background: transparent;
       cursor: pointer;
-      @media screen and (min-width: 768px) {
-        right: 0px;
-      }
+       @media screen and (min-width: 768px) {
+          right: -50px;
+        }
       img {
         width: 32px;
         height: 32px;
@@ -116,8 +134,15 @@
     display: flex;
     flex-direction: column;
     justify-content: center;
+    align-items: center;
     padding-top: 40px;
     gap: 8px;
+    & img{
+        @media screen and (min-width: 1440px) {
+          width: 388px;
+          height: 358px;
+        }
+    }
     &_text {
       font-weight: 400;
       font-size: 16px;
