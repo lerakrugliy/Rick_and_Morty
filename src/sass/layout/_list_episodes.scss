@@ -188,7 +188,10 @@
   padding: 16px;
   border: 2px solid #a1d737;
   border-radius: 16px;
-  background: linear-gradient(135deg, #23343b, #0d171d);
+  background-color: #0d171d;
+  background-image: linear-gradient(rgba(13, 23, 29, 0.3), rgba(13, 23, 29, 0.3)), var(--episode-image, none);
+  background-size: cover;
+  background-position: center;
   color: #fafafa;
 }
 
@@ -228,8 +231,26 @@
 }
 
 .ep-load[hidden],
-.ep-empty[hidden] {
+.ep-empty[hidden],
+.ep-no-results[hidden] {
   display: none;
+}
+
+.ep-no-results {
+  margin: 64px auto 0;
+  text-align: center;
+}
+
+.ep-no-results img {
+  margin: 0 auto;
+  width: 340px;
+  max-width: 100%;
+  height: auto;
+}
+
+.ep-no-results p {
+  margin: 24px 0 0;
+  font-size: 20px;
 }
 
 .ep-empty {

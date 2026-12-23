@@ -1,3 +1,12 @@
+import season1 from "../img/season-1.png";
+import season2 from "../img/season-2.png";
+import season3 from "../img/season-3.png";
+import season4 from "../img/season-4.png";
+import season5 from "../img/season-5.png";
+import season6 from "../img/season-6.png";
+
+const seasonImages = [season1, season2, season3, season4, season5, season6];
+
 export function createEpisodeCard(episode) {
   const card = document.createElement("li");
   card.className = "ep-card";
@@ -15,8 +24,14 @@ export function createEpisodeCard(episode) {
     </div>
   `;
 
+  const season = Number(episode.episode.slice(1, 3));
+  const image = seasonImages[season - 1];
+  if (image) {
+    card.style.setProperty("--episode-image", 'url("' + image + '")');
+  }
+
   card.querySelector(".ep-card-title").textContent = episode.name;
-  card.querySelector(".ep-card-season").textContent = Number(episode.episode.slice(1, 3));
+  card.querySelector(".ep-card-season").textContent = season;
   card.querySelector(".ep-card-date").textContent = episode.air_date;
   return card;
 }

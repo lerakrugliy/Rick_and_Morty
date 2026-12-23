@@ -5,6 +5,7 @@ const search = document.querySelector("#episode-search");
 const season = document.querySelector("#episode-season");
 const grid = document.querySelector(".ep-grid");
 const message = document.querySelector(".ep-empty");
+const noResults = document.querySelector(".ep-no-results");
 const loadButton = document.querySelector(".ep-load");
 
 const pageSize = 20;
@@ -31,7 +32,8 @@ function showEpisodes() {
     grid.append(createEpisodeCard(episode));
   });
 
-  showMessage(filtered.length ? "" : "No episodes match your search.");
+  showMessage("");
+  noResults.hidden = filtered.length > 0;
   loadButton.textContent = "Load more";
   loadButton.hidden = filtered.length <= visibleCount;
 }
@@ -41,7 +43,9 @@ function addSeasons() {
     return Number(episode.episode.slice(1, 3));
   }));
 
-  seasons.forEach(function (number) {
+  seasons.add(6);
+  season.replaceChildren(new Option("All seasons", "all"));
+  Array.from(seasons).sort(function (a, b) { return a - b; }).forEach(function (number) {
     const option = document.createElement("option");
     option.value = String(number);
     option.textContent = "Season " + number;
@@ -51,6 +55,7 @@ function addSeasons() {
 
 async function loadEpisodes() {
   failed = false;
+  noResults.hidden = true;
   loadButton.hidden = true;
   showMessage("Loading episodes...");
 
