@@ -65,8 +65,6 @@
             name="season"
           >
             <option value="all">All seasons</option>
-            <option value="1">Season 1</option>
-            <option value="2">Season 2</option>
           </select>
           <svg viewBox="0 0 20 20" width="20" height="20">
             <path
@@ -82,139 +80,13 @@
       </div>
     </form>
 
-    <ul class="ep-grid">
-      <li class="ep-card" data-title="Pilot" data-season="1">
-        <img src="./img/episodes/01-pilot.png" />
-      </li>
-      <li
-        class="ep-card"
-        data-title="Lawnmower Dog"
-        data-season="1"
-      >
-        <img src="./img/episodes/02-lawnmower-dog.png" />
-      </li>
-      <li class="ep-card" data-title="Anatomy Park" data-season="1">
-        <img src="./img/episodes/03-anatomy-park.png" />
-      </li>
-      <li
-        class="ep-card"
-        data-title="M. Night Shaym-Aliens!"
-        data-season="1"
-      >
-        <img src="./img/episodes/04-m-night-shaym-aliens.png" />
-      </li>
-      <li
-        class="ep-card"
-        data-title="Meeseeks and Destroy"
-        data-season="1"
-      >
-        <img src="./img/episodes/05-meeseeks-and-destroy.png" />
-      </li>
-      <li
-        class="ep-card"
-        data-title="Rick Potion #9"
-        data-season="1"
-      >
-        <img src="./img/episodes/06-rick-potion-9.png" />
-      </li>
-      <li
-        class="ep-card"
-        data-title="Raising Gazorpazorp"
-        data-season="1"
-      >
-        <img src="./img/episodes/07-raising-gazorpazorp.png" />
-      </li>
-      <li
-        class="ep-card"
-        data-title="Rixty Minutes"
-        data-season="1"
-      >
-        <img src="./img/episodes/08-rixty-minutes.png" />
-      </li>
-      <li
-        class="ep-card"
-        data-title="Something Ricked This Way Comes"
-        data-season="1"
-      >
-        <img src="./img/episodes/09-something-ricked-this-way-comes.png" />
-      </li>
-      <li
-        class="ep-card"
-        data-title="Close Rick-counters of the Rick Kind"
-        data-season="1"
-      >
-        <img src="./img/episodes/10-close-rick-counters.png" />
-      </li>
-      <li
-        class="ep-card"
-        data-title="Ricksy Business"
-        data-season="1"
-      >
-        <img src="./img/episodes/11-ricksy-business.png" />
-      </li>
-      <li
-        class="ep-card"
-        data-title="A Rickle in Time"
-        data-season="2"
-      >
-        <img src="./img/episodes/12-a-rickle-in-time.png" />
-      </li>
-      <li
-        class="ep-card"
-        data-title="Mortynight Run"
-        data-season="2"
-      >
-        <img src="./img/episodes/13-mortynight-run.png" />
-      </li>
-      <li
-        class="ep-card"
-        data-title="Auto Erotic Assimilation"
-        data-season="2"
-      >
-        <img src="./img/episodes/14-auto-erotic-assimilation.png" />
-      </li>
-      <li
-        class="ep-card"
-        data-title="Total Rickall"
-        data-season="2"
-      >
-        <img src="./img/episodes/15-total-rickall.png" />
-      </li>
-      <li class="ep-card" data-title="Get Schwifty" data-season="2">
-        <img src="./img/episodes/16-get-schwifty.png" />
-      </li>
-      <li
-        class="ep-card"
-        data-title="The Ricks Must Be Crazy"
-        data-season="2"
-      >
-        <img src="./img/episodes/17-the-ricks-must-be-crazy.png" />
-      </li>
-      <li
-        class="ep-card"
-        data-title="Big Trouble in Little Sanchez"
-        data-season="2"
-      >
-        <img src="./img/episodes/18-big-trouble-little-sanchez.png" />
-      </li>
-      <li
-        class="ep-card"
-        data-title="Interdimensional Cable 2: Tempting Fate"
-        data-season="2"
-      >
-        <img src="./img/episodes/19-interdimensional-cable-2.png" />
-      </li>
-      <li
-        class="ep-card"
-        data-title="Look Who's Purging Now"
-        data-season="2"
-      >
-        <img src="./img/episodes/20-look-whos-purging-now.png" />
-      </li>
-    </ul>
+    <ul class="ep-grid"></ul>
 
-    <p class="ep-empty" role="status" hidden>
-      No episodes match your search.
-    </p>
+    <p class="ep-empty" role="status" hidden></p>
+    <div class="ep-no-results" role="status" hidden>
+      <img src="./img/not-found.png" alt="" />
+      <p>Oops! Try looking for something else...</p>
+    </div>
+    <button class="ep-load" type="button" hidden>Load more</button>
   </div>
 </section>
