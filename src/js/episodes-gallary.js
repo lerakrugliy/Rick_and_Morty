@@ -1,33 +1,102 @@
-const form = document.querySelector('.ep-filters');
-const search = document.querySelector('#episode-search');
-const season = document.querySelector('#episode-season');
-const cards = document.querySelectorAll('.ep-card');
-const empty = document.querySelector('.ep-empty');
+import { createEpisodeCard } from "./create-episodes-markup.js";
 
-if (form && search && season && empty) {
-  function filterEpisodes() {
-    const name = search.value.trim().toLowerCase();
-    const selectedSeason = season.value;
-    let count = 0;
+const form = document.querySelector(".ep-filters");
+const search = document.querySelector("#episode-search");
+const season = document.querySelector("#episode-season");
+const grid = document.querySelector(".ep-grid");
+const message = document.querySelector(".ep-empty");
+const loadButton = document.querySelector(".ep-load");
 
-    cards.forEach(function (card) {
-      const title = card.dataset.title.toLowerCase();
-      const matchesName = title.includes(name);
-      const matchesSeason = selectedSeason === 'all' || card.dataset.season === selectedSeason;
+const pageSize = 20;
+let episodes = [];
+let visibleCount = pageSize;
+let failed = false;
 
-      card.hidden = !(matchesName && matchesSeason);
-      if (!card.hidden) {
-        count = count + 1;
-      }
-    });
-
-    empty.hidden = count > 0;
-  }
-
-  form.addEventListener('submit', function (event) {
-    event.preventDefault();
-    filterEpisodes();
-  });
-  search.addEventListener('input', filterEpisodes);
-  season.addEventListener('change', filterEpisodes);
+function showMessage(text) {
+  message.textContent = text;
+  message.hidden = !text;
 }
+
+function showEpisodes() {
+  const name = search.value.trim().toLowerCase();
+  const selectedSeason = season.value;
+  const filtered = episodes.filter(function (episode) {
+    const number = String(Number(episode.episode.slice(1, 3)));
+    return episode.name.toLowerCase().includes(name) &&
+      (selectedSeason === "all" || number === selectedSeason);
+  });
+
+  grid.replaceChildren();
+  filtered.slice(0, visibleCount).forEach(function (episode) {
+    grid.append(createEpisodeCard(episode));
+  });
+
+  showMessage(filtered.length ? "" : "No episodes match your search.");
+  loadButton.textContent = "Load more";
+  loadButton.hidden = filtered.length <= visibleCount;
+}
+
+function addSeasons() {
+  const seasons = new Set(episodes.map(function (episode) {
+    return Number(episode.episode.slice(1, 3));
+  }));
+
+  seasons.forEach(function (number) {
+    const option = document.createElement("option");
+    option.value = String(number);
+    option.textContent = "Season " + number;
+    season.append(option);
+  });
+}
+
+async function loadEpisodes() {
+  failed = false;
+  loadButton.hidden = true;
+  showMessage("Loading episodes...");
+
+  try {
+    let url = "https://rickandmortyapi.com/api/episode";
+    const results = [];
+    while (url) {
+      const response = await fetch(url);
+      if (!response.ok) {
+        throw new Error("Could not load episodes");
+      }
+      const data = await response.json();
+      results.push(...data.results);
+      url = data.info.next;
+    }
+    episodes = results;
+    addSeasons();
+    showEpisodes();
+  } catch (error) {
+    failed = true;
+    showMessage("Could not load episodes. Please try again.");
+    loadButton.textContent = "Try again";
+    loadButton.hidden = false;
+  }
+}
+
+function resetList() {
+  visibleCount = pageSize;
+  if (!failed && episodes.length) {
+    showEpisodes();
+  }
+}
+
+form.addEventListener("submit", function (event) {
+  event.preventDefault();
+  resetList();
+});
+search.addEventListener("input", resetList);
+season.addEventListener("change", resetList);
+loadButton.addEventListener("click", function () {
+  if (failed) {
+    loadEpisodes();
+    return;
+  }
+  visibleCount += pageSize;
+  showEpisodes();
+});
+
+loadEpisodes();
