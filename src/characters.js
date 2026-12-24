@@ -1,1 +1,2 @@
-import "./js/create-characters-markup"
+import './js/api.js';
+import './js/modal_characters.js'
