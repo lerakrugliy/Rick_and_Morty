@@ -1,12 +1,16 @@
 <section class="list_characters">
   <div class="container list_characters_container">
     <div class="list_characters_divider"></div>
-    <form class="list_characters_form">
+    <form class="list_characters_form list_characters_form_js">
       <div class="list_characters_form_div">
         <p class="list_characters_form_text">Name</p>
-        <input class="list_characters_form_input list_characters_form_input_name" type="text" placeholder="Enter name" />
+        <input
+          class="list_characters_form_input list_characters_form_input_name"
+          type="text"
+          placeholder="Enter name"
+        />
         <button type="button" class="list_characters_form_button">
-          <img src="#" alt="search" />
+          <img src="./img/search.svg" alt="search" />
         </button>
       </div>
 
@@ -16,7 +20,7 @@
           list="list_characters_form_input-status"
           class="list_characters_form_input"
         />
-        <img src="#" alt="arrow" class="list_characters_form_img">
+        <img src="./img/arrow.svg" alt="arrow" class="list_characters_form_img" />
         <datalist id="list_characters_form_input-status">
           <option value="Alive"></option>
           <option value="Dead"></option>
@@ -30,7 +34,7 @@
           list="list_characters_form_input-species"
           class="list_characters_form_input"
         />
-        <img src="#" alt="arrow" class="list_characters_form_img">
+        <img src="./img/arrow.svg" alt="arrow" class="list_characters_form_img" />
         <datalist id="list_characters_form_input-species">
           <option value="Human"></option>
           <option value="Alien"></option>
@@ -50,7 +54,7 @@
           list="list_characters_form_input-gender"
           class="list_characters_form_input"
         />
-        <img src="#" alt="arrow" class="list_characters_form_img">
+        <img src="./img/arrow.svg" alt="arrow" class="list_characters_form_img" />
         <datalist id="list_characters_form_input-gender">
           <option value="All"></option>
           <option value="Female"></option>
@@ -59,12 +63,15 @@
           <option value="Unknown"></option>
         </datalist>
       </div>
-
     </form>
-    <div class="list_characters_error">
-<img src="./img/not-found.png" alt="oops" />
-    <p class="list_characters_error_text">Oops! Try looking for something else...</p>
+
+    <div class="list_characters_css list_characters_js"></div>
+
+    <div class="list_characters_error list_characters_error_js ">
+      <img src="./img/not-found.png" alt="oops" />
+      <p class="list_characters_error_text">
+        Oops! Try looking for something else...
+      </p>
     </div>
-    
   </div>
 </section>

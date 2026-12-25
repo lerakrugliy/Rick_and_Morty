@@ -3,14 +3,14 @@
   outline: 1px solid red;
   width: 375px;
   padding: 0 20px;
-  @media screen and (min-width: 768px) {
+  @media (min-width: 768px) {
     width: 768px;
    padding: 0 32px;
    outline: 1px solid blue;
   }
-  @media screen and (min-width: 1440px) {
-    width: 1400px;
-     padding: 0 128px;
+  @media (min-width: 1440px) {
+    width: 1440px;
+     padding: 0 120px;
      outline: 1px solid green;
   }
 }
