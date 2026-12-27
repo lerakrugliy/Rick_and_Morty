@@ -1,3 +1,8 @@
+.episodes-page .page-header .container {
+  max-width: 100%;
+  outline: none;
+}
+
 .hero-episodes {
   font-family: var(--font-family);
   background: #0d171d;
@@ -20,7 +25,7 @@
 }
 
 .ep-title {
-  font-size: 96px;
+  font-size: clamp(60px, 8.5vw, 96px);
   line-height: 1.1;
   margin: 0 0 16px;
 }
@@ -48,6 +53,7 @@
 
 .ep-art {
   width: 48%;
+  min-width: 0;
   max-width: 560px;
   height: auto;
 }

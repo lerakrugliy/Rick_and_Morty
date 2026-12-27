@@ -11,7 +11,9 @@ export function createEpisodeCard(episode) {
   const card = document.createElement("li");
   card.className = "ep-card";
   card.innerHTML = `
-    <h2 class="ep-card-title"></h2>
+    <h2 class="ep-card-title">
+      <button class="ep-open" type="button" aria-haspopup="dialog"></button>
+    </h2>
     <div class="ep-card-info">
       <div>
         <span>Season</span>
@@ -30,7 +32,7 @@ export function createEpisodeCard(episode) {
     card.style.setProperty("--episode-image", 'url("' + image + '")');
   }
 
-  card.querySelector(".ep-card-title").textContent = episode.name;
+  card.querySelector(".ep-open").textContent = episode.name;
   card.querySelector(".ep-card-season").textContent = season;
   card.querySelector(".ep-card-date").textContent = episode.air_date;
   return card;
