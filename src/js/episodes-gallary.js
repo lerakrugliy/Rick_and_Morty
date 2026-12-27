@@ -1,4 +1,5 @@
 import { createEpisodeCard } from "./create-episodes-markup.js";
+import { openEpisode } from "./modal_episodes.js";
 
 const form = document.querySelector(".ep-filters");
 const search = document.querySelector("#episode-search");
@@ -29,7 +30,11 @@ function showEpisodes() {
 
   grid.replaceChildren();
   filtered.slice(0, visibleCount).forEach(function (episode) {
-    grid.append(createEpisodeCard(episode));
+    const card = createEpisodeCard(episode);
+    card.querySelector(".ep-open").addEventListener("click", function () {
+      openEpisode(episode);
+    });
+    grid.append(card);
   });
 
   showMessage("");
