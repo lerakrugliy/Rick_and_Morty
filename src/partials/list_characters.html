@@ -5,8 +5,9 @@
       <div class="list_characters_form_div">
         <p class="list_characters_form_text">Name</p>
         <input
-          class="list_characters_form_input list_characters_form_input_name"
           type="text"
+          class="list_characters_form_input list_characters_form_input_name"
+          name="name"
           placeholder="Enter name"
         />
         <button type="button" class="list_characters_form_button">
@@ -17,11 +18,17 @@
       <div class="list_characters_form_div">
         <p class="list_characters_form_text">Status</p>
         <input
-          list="list_characters_form_input-status"
+          type="text"
+          name="status"
+          list="status"
           class="list_characters_form_input"
         />
-        <img src="./img/arrow.svg" alt="arrow" class="list_characters_form_img" />
-        <datalist id="list_characters_form_input-status">
+        <img
+          src="./img/arrow.svg"
+          alt="arrow"
+          class="list_characters_form_img"
+        />
+        <datalist id="status">
           <option value="Alive"></option>
           <option value="Dead"></option>
           <option value="Unknown"></option>
@@ -31,11 +38,17 @@
       <div class="list_characters_form_div">
         <p class="list_characters_form_text">Species</p>
         <input
-          list="list_characters_form_input-species"
+          type="text"
+          name="species"
+          list="species"
           class="list_characters_form_input"
         />
-        <img src="./img/arrow.svg" alt="arrow" class="list_characters_form_img" />
-        <datalist id="list_characters_form_input-species">
+        <img
+          src="./img/arrow.svg"
+          alt="arrow"
+          class="list_characters_form_img"
+        />
+        <datalist id="species">
           <option value="Human"></option>
           <option value="Alien"></option>
           <option value="Mythological Creature"></option>
@@ -51,11 +64,17 @@
       <div class="list_characters_form_div">
         <p class="list_characters_form_text">Gender</p>
         <input
-          list="list_characters_form_input-gender"
+          type="text"
+          name="gender"
+          list="gender"
           class="list_characters_form_input"
         />
-        <img src="./img/arrow.svg" alt="arrow" class="list_characters_form_img" />
-        <datalist id="list_characters_form_input-gender">
+        <img
+          src="./img/arrow.svg"
+          alt="arrow"
+          class="list_characters_form_img"
+        />
+        <datalist id="gender">
           <option value="All"></option>
           <option value="Female"></option>
           <option value="Male"></option>
@@ -67,11 +86,16 @@
 
     <div class="list_characters_css list_characters_js"></div>
 
-    <div class="list_characters_error list_characters_error_js ">
+    <div class="list_characters_error list_characters_error_js">
       <img src="./img/not-found.png" alt="oops" />
       <p class="list_characters_error_text">
         Oops! Try looking for something else...
       </p>
+    </div>
+    <div class="list_characters_div">
+      <button class="list_characters_div_button is-hidden" type="submit">
+        Load more
+      </button>
     </div>
   </div>
 </section>
