@@ -1,4 +1,4 @@
-import"./main-5a8be0dc.js";const _="https://rickandmortyapi.com/api";document.querySelector(".list_characters_form_js");const h=document.querySelector(".list_characters_js"),n=document.querySelector(".list_characters_error_js"),u=async()=>{const s=await fetch(`${_}/character`);if(!s.ok)throw new Error(s.status);return await s.json()},y=s=>{const e=s.map(t=>`
+import"./main-b52ad392.js";const _="https://rickandmortyapi.com/api";document.querySelector(".list_characters_form_js");const h=document.querySelector(".list_characters_js"),n=document.querySelector(".list_characters_error_js"),u=async()=>{const s=await fetch(`${_}/character`);if(!s.ok)throw new Error(s.status);return await s.json()},y=s=>{const e=s.map(t=>`
         <div class="list_characters_card" data-action="open-modal" data-id="${t.id}">
           <img src="${t.image}" alt="${t.name}">
           <p class="list_characters_card_name">${t.name}</p>
