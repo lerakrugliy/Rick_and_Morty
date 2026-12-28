@@ -125,7 +125,7 @@
       img {
         width: 32px;
         height: 32px;
-        &:first-child{
+        &:first-child {
           width: 18px;
           height: 18px;
         }
@@ -143,8 +143,8 @@
       gap: 30px;
     }
     @media screen and (min-width: 1440px) {
-        gap: 25px;
-      }
+      gap: 25px;
+    }
   }
   &_card {
     padding-bottom: 40px;
@@ -167,23 +167,32 @@
       font-size: 16px;
       line-height: 113%;
       margin-bottom: 8px;
+      width: 335px;
+      @media screen and (min-width: 1440px) {
+        width: 280px;
+      }
     }
     &_origin {
       font-weight: 400;
       font-size: 14px;
       margin-bottom: 5px;
-      &-span {
-        color: rgba(17, 17, 17, 0.5);
-      }
-  }
-    &_location {
-      font-weight: 400;
-      font-size: 14px;
+      width: 335px;
       &-span {
         color: rgba(17, 17, 17, 0.5);
       }
       @media screen and (min-width: 1440px) {
-       width: 280px;
+        width: 280px;
+      }
+    }
+    &_location {
+      font-weight: 400;
+      font-size: 14px;
+      width: 335px;
+      &-span {
+        color: rgba(17, 17, 17, 0.5);
+      }
+      @media screen and (min-width: 1440px) {
+        width: 280px;
       }
     }
   }
@@ -213,8 +222,38 @@
       }
     }
   }
+  &_div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 80px;
+    @media screen and (min-width: 768px) {
+      padding-bottom: 128px;
+    }
+    &_button {
+      border-radius: 1000px;
+      background-color: var(--accent-color);
+      font-size: 12px;
+      line-height: 133%;
+      font-weight: 600;
+      padding: 10px 20px;
+      width: 117px;
+      height: 36px;
+      @media screen and (min-width: 768px) {
+        padding: 12px 24px;
+        width: 136px;
+        height: 42px;
+        font-size: 14px;
+        line-height: 129%;
+      }
+    }
+  }
 }
 
-.characters_error{
+.characters_error {
+  display: none;
+}
+
+.is-hidden {
   display: none;
 }
