@@ -10,9 +10,9 @@
     <link href="https://fonts.googleapis.com/css2?family=Montserrat&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css" integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     
-    <script type="module" crossorigin src="/Rick_and_Morty/assets/characters-9d066894.js"></script>
-    <link rel="modulepreload" crossorigin href="/Rick_and_Morty/assets/main-b02e760d.js">
-    <link rel="stylesheet" href="/Rick_and_Morty/assets/main-f56ff1c7.css">
+    <script type="module" crossorigin src="/Rick_and_Morty/assets/characters-80549bfb.js"></script>
+    <link rel="modulepreload" crossorigin href="/Rick_and_Morty/assets/main-9cfe06b1.js">
+    <link rel="stylesheet" href="/Rick_and_Morty/assets/main-ba0cc206.css">
   </head>
   <body> 
     <header class="page-header">
@@ -52,81 +52,78 @@
         <p class="list_characters_form_text">Name</p>
         <input
           type="text"
-          class="list_characters_form_input list_characters_form_input_name"
+          class="list_characters_form_select list_characters_form_select_name"
           name="name"
           placeholder="Enter name"
         />
-        <button type="button" class="list_characters_form_button">
+        <div class="list_characters_form_button">
           <img src="/Rick_and_Morty/assets/search-1bc5ab50.svg" alt="search" />
-        </button>
+        </div>
       </div>
 
       <div class="list_characters_form_div">
         <p class="list_characters_form_text">Status</p>
-        <input
-          type="text"
-          name="status"
-          list="status"
-          class="list_characters_form_input"
-        />
         <img
           src="/Rick_and_Morty/assets/arrow-1981cc9f.svg"
           alt="arrow"
           class="list_characters_form_img"
         />
-        <datalist id="status">
-          <option value="Alive"></option>
-          <option value="Dead"></option>
-          <option value="Unknown"></option>
-        </datalist>
+        <select
+          id="status"
+          name="status"
+          list="status"
+          class="list_characters_form_select"
+        >
+          <option>Alive</option>
+          <option>Dead</option>
+          <option>Unknown</option>
+        </select>
       </div>
 
       <div class="list_characters_form_div">
         <p class="list_characters_form_text">Species</p>
-        <input
-          type="text"
-          name="species"
-          list="species"
-          class="list_characters_form_input"
-        />
         <img
           src="/Rick_and_Morty/assets/arrow-1981cc9f.svg"
           alt="arrow"
           class="list_characters_form_img"
         />
-        <datalist id="species">
-          <option value="Human"></option>
-          <option value="Alien"></option>
-          <option value="Mythological Creature"></option>
-          <option value="Humanoid"></option>
-          <option value="Animal"></option>
-          <option value="Cronenberg"></option>
-          <option value="Poopybutthole"></option>
-          <option value="Robot"></option>
-          <option value="Disease"></option>
-        </datalist>
+        <select
+          id="species"
+          name="species"
+          list="species"
+          class="list_characters_form_select"
+        >
+          <option>Human</option>
+          <option>Alien</option>
+          <option >Mythological Creature</option>
+          <option>Humanoid</option>
+          <option>Animal</option>
+          <option>Cronenberg</option>
+          <option >Poopybutthole</option>
+          <option>Robot</option>
+          <option>Disease</option>
+        </select>
       </div>
 
       <div class="list_characters_form_div">
         <p class="list_characters_form_text">Gender</p>
-        <input
-          type="text"
-          name="gender"
-          list="gender"
-          class="list_characters_form_input"
-        />
         <img
           src="/Rick_and_Morty/assets/arrow-1981cc9f.svg"
           alt="arrow"
           class="list_characters_form_img"
         />
-        <datalist id="gender">
-          <option value="All"></option>
-          <option value="Female"></option>
-          <option value="Male"></option>
-          <option value="Genderless"></option>
-          <option value="Unknown"></option>
-        </datalist>
+        <select
+          id="gender"
+          name="gender"
+          list="gender"
+          class="list_characters_form_select"
+        >
+          <option>All</option>
+          <option>Female</option>
+          <option>Male</option>
+          <option>Genderless</option>
+          <option>Unknown</option>
+        </select>
       </div>
     </form>
 
