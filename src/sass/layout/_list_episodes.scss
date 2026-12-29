@@ -28,53 +28,73 @@
 }
 
 .ep-filters {
-  display: flex;
-  gap: 32px;
-}
-
-.ep-field {
-  width: 354px;
+  display: grid;
+  grid-template-columns: 233px 190px;
+  justify-content: center;
+  gap: 16px;
 }
 
 .ep-label {
   display: block;
   margin-bottom: 8px;
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 400;
+  line-height: 17px;
 }
 
 .ep-search,
 .ep-select-box {
   display: flex;
   align-items: center;
-  height: 48px;
-  border: 1px solid #d4d8da;
-  border-radius: 8px;
+  height: 50px;
+  border: 1.5px solid var(--second-text-color);
+  border-radius: 100px;
+  font-size: 16px;
+  line-height: 1.25;
+}
+
+.ep-search {
+  background-color: var(--second-divide-color);
+}
+
+.ep-search:focus-within,
+.ep-select-box:focus-within {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 3px;
 }
 
 .ep-input,
 .ep-select {
   width: 100%;
   height: 100%;
-  padding: 0 14px;
+  padding: 0 24px;
   border: 0;
-  border-radius: 8px;
+  border-radius: inherit;
+  outline: none;
   background: transparent;
-  color: #111;
+  color: inherit;
   font: inherit;
-  font-size: 14px;
 }
 
 .ep-input {
   min-width: 0;
+  padding-right: 0;
+}
+
+.ep-input::placeholder {
+  color: inherit;
+  opacity: 1;
 }
 
 .ep-search-button {
   display: flex;
   align-items: center;
-  justify-content: center;
-  width: 48px;
+  justify-content: flex-end;
+  flex-shrink: 0;
   height: 100%;
+  padding: 0 22px 0 10px;
+  border-radius: inherit;
+  color: inherit;
 }
 
 .ep-select-box {
@@ -83,13 +103,13 @@
 
 .ep-select {
   appearance: none;
-  padding-right: 40px;
+  padding-right: 50px;
   cursor: pointer;
 }
 
 .ep-select-box svg {
   position: absolute;
-  right: 14px;
+  right: 22px;
   pointer-events: none;
 }
 
@@ -213,19 +233,26 @@
     padding: 36px 20px 72px;
   }
 
-  .ep-filters {
-    flex-direction: column;
-    gap: 18px;
+  .ep-label {
+    font-size: 12px;
+    line-height: 15px;
   }
 
-  .ep-field {
-    width: 100%;
+  .ep-search,
+  .ep-select-box {
+    height: 46px;
   }
 
   .ep-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 20px 12px;
     margin-top: 40px;
+  }
+}
+
+@media (max-width: 479px) {
+  .ep-filters {
+    grid-template-columns: 1fr;
   }
 }
 
