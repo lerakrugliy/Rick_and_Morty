@@ -9,6 +9,19 @@ let page = 1;
 let filters = {};
 let isLoading = false;
 let hasNextPage = true;
+let requestId = 0;
+
+const debounce = (callback, delay) => {
+  let timeoutId;
+
+  return (...args) => {
+    clearTimeout(timeoutId);
+
+    timeoutId = setTimeout(() => {
+      callback(...args);
+    }, delay);
+  };
+};
 
 const getCharacters = async () => {
   const params = new URLSearchParams({
@@ -37,32 +50,32 @@ const renderCharacters = characters => {
   const markup = characters
     .map(
       character => `
-    <div
-      class="list_characters_card"
-      data-action="open-modal"
-      data-id="${character.id}"
-    >
-      <img src="${character.image}" alt="${character.name}">
+        <div
+          class="list_characters_card"
+          data-action="open-modal"
+          data-id="${character.id}"
+        >
+          <img src="${character.image}" alt="${character.name}">
 
-      <p class="list_characters_card_name">
-        ${character.name}
-      </p>
+          <p class="list_characters_card_name">
+            ${character.name}
+          </p>
 
-      <p class="list_characters_card_origin">
-        <span class="list_characters_card_origin-span">
-          Origin:
-        </span>
-        ${character.origin.name}
-      </p>
+          <p class="list_characters_card_origin">
+            <span class="list_characters_card_origin-span">
+              Origin:
+            </span>
+            ${character.origin.name}
+          </p>
 
-      <p class="list_characters_card_location">
-        <span class="list_characters_card_location-span">
-          Location:
-        </span>
-        ${character.location.name}
-      </p>
-    </div>
-  `
+          <p class="list_characters_card_location">
+            <span class="list_characters_card_location-span">
+              Location:
+            </span>
+            ${character.location.name}
+          </p>
+        </div>
+      `
     )
     .join('');
 
@@ -71,7 +84,6 @@ const renderCharacters = characters => {
 
 const getFilters = () => {
   const formData = new FormData(form);
-
   const result = {};
 
   for (const [key, value] of formData.entries()) {
@@ -86,10 +98,10 @@ const getFilters = () => {
 };
 
 const onFilterChange = async () => {
-  if (isLoading) return;
-
   page = 1;
   filters = getFilters();
+
+  const currentRequestId = ++requestId;
 
   gallery.innerHTML = '';
   hideError();
@@ -101,6 +113,8 @@ const onFilterChange = async () => {
 
   try {
     const data = await getCharacters();
+
+    if (currentRequestId !== requestId) return;
 
     if (!data.results || data.results.length === 0) {
       showError();
@@ -115,12 +129,18 @@ const onFilterChange = async () => {
       loadMoreBtn.classList.remove('is-hidden');
     }
   } catch (err) {
+    if (currentRequestId !== requestId) return;
+
     console.error(err);
     showError();
   } finally {
-    isLoading = false;
+    if (currentRequestId === requestId) {
+      isLoading = false;
+    }
   }
 };
+
+const debounceFilterChange = debounce(onFilterChange, 500);
 
 const onLoadMore = async () => {
   if (isLoading || !hasNextPage) return;
@@ -153,7 +173,7 @@ const init = async () => {
   await onFilterChange();
 };
 
-form.addEventListener('input', onFilterChange);
+form.addEventListener('input', debounceFilterChange);
 form.addEventListener('change', onFilterChange);
 
 loadMoreBtn.addEventListener('click', onLoadMore);
