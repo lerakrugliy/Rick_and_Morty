@@ -1,6 +1,6 @@
 .hero_characters {
   background-color: var(--bg-dark);
-  padding-top: 62px;
+  padding-top: 100px;
   padding-bottom: 80px;
   border-radius: 0 0 60px 60px;
   &_container {
@@ -60,7 +60,10 @@
     color: var(--first-text-color);
     @media screen and (min-width: 1440px) {
       font-size: 14px;
-    }
+     }
+     &:hover{
+      border: 1px solid var(--accent-color);
+     }
   }
   &_gradient {
     &_img {
