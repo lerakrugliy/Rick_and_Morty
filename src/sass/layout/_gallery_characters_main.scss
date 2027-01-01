@@ -1,0 +1,115 @@
+.gallery_characters_main {
+  background-color: var(--bg-dark);
+  padding-top: 80px;
+  padding-bottom: 80px;
+  border-radius: 40px;
+  overflow: hidden;
+  @media screen and (min-width: 768px) {
+    padding-top: 100px;
+    padding-bottom: 100px;
+    border-radius: 60px;
+  }
+  @media screen and (min-width: 1440px) {
+    border-radius: 100px;
+  }
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .gallery_characters_title {
+    margin: 0 40px 40px 20px;
+    text-align: left;
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 28px;
+    max-width: 50%;
+    line-height: 109%;
+    color: var(--first-text-color);
+    @media screen and (min-width: 768px) {
+      max-width: 80%;
+      margin: 0 32px 64px;
+      font-size: 44px;
+    }
+    @media screen and (min-width: 1440px) {
+      max-width: 620px;
+      margin-left: 128px;
+    }
+
+    span {
+      display: inline-block;
+      padding: 0 6px;
+      border-radius: 1000px;
+      background-color: var(--accent-color);
+    }
+  }
+
+  .gallery_characters_list {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    @media screen and (min-width: 768px) {
+      gap: 24px;
+    }
+  }
+
+  .wrapper_div {
+    flex-shrink: 0; /* картки не стискаються */
+    box-sizing: border-box;
+    width: 196px;
+    height: 216px;
+    border: 2px solid var(--accent-color);
+    border-radius: 16px;
+    overflow: hidden;
+    @media screen and (min-width: 768px) {
+      width: 254px;
+      height: 310px;
+      border-radius: 20px;
+    }
+    @media screen and (min-width: 1440px) {
+      width: 278px;
+      height: 312px;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  .gallery_characters_link {
+    align-self: flex-end;
+    margin: 24px 20px 0 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    width: 113px;
+    height: 42px;
+    padding: 12px 24px;
+    border-radius: 1000px;
+    background-color: var(--accent-color);
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--second-text-color);
+    text-decoration: none;
+    transition: background-color 0.3s;
+    @media screen and (min-width: 768px) {
+      margin: 32px 32px 0 0;
+    }
+    @media screen and (min-width: 1440px) {
+      margin-right: 128px;
+    }
+  }
+  .gallery_characters_link:hover {
+    background-color: var(--bg-light);
+  }
+}
