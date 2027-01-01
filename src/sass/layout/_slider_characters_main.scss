@@ -1,0 +1,137 @@
+section.slider_characters {
+  background-color: #fafafa;
+  font-family: var(--font-family);
+  color: #212121;
+ padding-top: 128px;
+padding-bottom: 128px;
+}
+
+.slider_characters_container {
+  box-sizing: border-box;
+  max-width: 375px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.slider_characters_title {
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 100%;
+  color: #10181f;
+  margin: 0 0 40px 0;
+}
+
+
+.slider_characters_title .slider_characters {
+  display: inline-block;
+  background-color: #10181f;
+  color: #fafafa;
+  border-radius: 100px;
+  padding: 2px 14px;
+}
+
+.slider_div {
+  background-color: #a1d737;
+  border-radius: 40px;
+  height: 335px;
+}
+
+/* ховаємо всі картинки крім першої */
+.slider_div ~ .slider_div {
+  display: none;
+}
+
+.slider_div img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.slider_list {
+  list-style: none;
+  padding: 0;
+  margin: 32px 0 0 0;
+}
+
+.slider_li {
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 24px;
+  margin-bottom: 24px;
+  cursor: pointer;
+}
+
+.slider_title {
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 117%;
+  color: #111;
+  margin: 0 0 12px 0;
+  transition: 0.3s;
+}
+
+.slider_li:hover .slider_title {
+  color: #a1d737;
+}
+
+.slider_text {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 113%;
+  color: #111;
+  margin: 0;
+}
+
+
+
+@media (min-width: 768px) {
+  .slider_characters_container {
+    max-width: 768px;
+    padding: 0 32px;
+  }
+
+  .slider_characters_title {
+    font-size: 44px;
+    margin-bottom: 64px;
+  }
+
+  .slider_div {
+    height: 704px;
+    border-radius: 96px;
+  }
+}
+
+
+@media (min-width: 1440px) {
+  section.slider_characters {
+    padding-top: 128px;
+    padding-bottom: 128px;
+  }
+
+  .slider_characters_container {
+    max-width: 1440px;
+    padding: 0 128px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    column-gap: 112px;
+  }
+
+  .slider_characters_title {
+    width: 100%;
+    font-size: 48px;
+  }
+
+  .slider_div {
+    width: 424px;
+    height: 644px;
+    border-radius: 80px;
+  }
+
+  .slider_list {
+    flex: 1;
+    margin-top: 0;
+  }
+}
