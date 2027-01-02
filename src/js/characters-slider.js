@@ -1,8 +1,8 @@
-import rick from "../img/Rick Sanchez.png";
-import morty from "../img/Morty Smith.png";
-import summer from "../img/Summer Smith.png";
-import beth from "../img/Beth Smith.png";
-import jerry from "../img/Jerry Smith.png";
+import rick from "./img/Rick Sanchez.png";
+import morty from "./img/Morty Smith.png";
+import summer from "./img/Summer Smith.png";
+import beth from "./img/Beth Smith.png";
+import jerry from "./img/Jerry Smith.png";
 
 let picture = document.querySelector(".slider_div img");
 let box = document.querySelector(".slider_div");
