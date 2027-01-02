@@ -1,5 +1,2 @@
-console.log("JS працює");
-
-import "./js/characters-slider";
-import "./js/gallary-episodes-slider";
-import "./js/episodes-gallary";
+import "./js/characters-slider.js";
+import "./js/gallary-episodes-slider.js";
