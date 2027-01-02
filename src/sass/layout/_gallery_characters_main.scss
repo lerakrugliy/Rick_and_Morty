@@ -28,11 +28,11 @@
     font-family: var(--font-family);
     font-weight: 600;
     font-size: 28px;
-    max-width: 50%;
+    max-width: 48%;
     line-height: 109%;
     color: var(--first-text-color);
     @media screen and (min-width: 768px) {
-      max-width: 80%;
+    max-width: 50%;
       margin: 0 32px 64px;
       font-size: 44px;
     }

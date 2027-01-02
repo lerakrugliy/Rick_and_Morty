@@ -32,15 +32,14 @@ padding-bottom: 128px;
 }
 
 .slider_div {
-  background-color: #a1d737;
+ 
   border-radius: 40px;
   height: 335px;
 }
 
-/* ховаємо всі картинки крім першої */
-.slider_div ~ .slider_div {
+.slider_div ~ .slider_div { 
   display: none;
-}
+ }
 
 .slider_div img {
   width: 100%;
