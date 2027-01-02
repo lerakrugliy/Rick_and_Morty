@@ -1,16 +1,16 @@
 .container {
   margin: 0 auto;
-  outline: 1px solid red;
+  // outline: 1px solid red;
   width: 375px;
   padding: 0 20px;
   @media (min-width: 768px) {
     width: 768px;
    padding: 0 32px;
-   outline: 1px solid blue;
+  //  outline: 1px solid blue;
   }
   @media (min-width: 1440px) {
     width: 1440px;
      padding: 0 120px;
-     outline: 1px solid green;
+    //  outline: 1px solid green;
   }
 }
